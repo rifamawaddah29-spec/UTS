@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>iPad App for the Artists</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+ 
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/rifamawaddah_02?igsh=dXJ0azB2Z29yazBv" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+ 
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/rifaaw.jpg" class="full-width-image" alt="Healing">
+			<h1 class="project-title">Healing</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Healing
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Healing Memberi Waktu untuk Hati yang Lelah</h2>
+						<p>Healing bukan berarti seseorang lemah. Healing adalah bentuk keberanian untuk mengakui bahwa diri sendiri juga butuh istirahat. Dalam hidup, tidak semua luka terlihat. Ada rasa kecewa yang dipendam, ada pikiran yang terlalu penuh, dan ada hati yang diam-diam lelah menghadapi banyak hal. Karena itu, healing menjadi penting agar seseorang tidak terus memaksa dirinya untuk kuat setiap waktu. Healing tidak selalu tentang pergi jauh atau liburan mahal. Kadang healing bisa sesederhana mendengarkan musik, menonton langit sore, menulis jurnal, atau memberi waktu untuk diri sendiri tanpa tekanan.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+ 
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Jenis-Jenis Healing</h2>
+						<ul>
+							<li>Self Healing : Memulihkan diri dengan menerima dan memahami perasaan sendiri.</li>
+							<li>Nature Healing : Healing dengan menikmati suasana alam yang tenang.</li>
+							<li>Social Healing : Menghabiskan waktu bersama orang-orang yang membuat nyaman.</li>
+							<li>Creative Healing : Healing melalui kegiatan kreatif seperti musik atau menggambar.</li>
+                            <li>Spiritual Healing : Menenangkan hati dengan doa dan mendekatkan diri kepada Tuhan.</li>
+                            <li>Physical Healing : Memulihkan tubuh melalui istirahat, olahraga, dan tidur cukup.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+ 
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Kenapa Healing Itu Penting?</h2>
+						<p>Healing membantu kita:</p>
+						<ul>
+							<li>Menenangkan pikiran, Mengurangi stres dan tekanan, Mengenal diri sendiri lebih baik, Mengembalikan semangat hidup, Membantu hati menerima dan memaafkan, Membuat kita lebih kuat menghadapi kehidupan. Healing penting karena manusia bukan mesin yang bisa terus kuat setiap waktu. Ada saat di mana hati lelah, pikiran penuh, dan tubuh meminta istirahat. Jika seseorang terus memendam rasa sakit tanpa memberi dirinya waktu untuk pulih, lama-lama ia bisa kehilangan semangat, merasa kosong, bahkan sulit menikmati hidup. Healing bukan tentang melupakan luka dengan cepat, tetapi belajar hidup dengan lebih tenang setelah melewati banyak hal. Karena tidak apa-apa untuk berhenti sejenak. Tidak apa-apa untuk lelah. Dan tidak apa-apa untuk memulihkan diri sebelum melanjutkan perjalanan hidup lagi.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+ 
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Gallery</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="./img/ippaa.jpg" alt="Healing">
+								</div>
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+ 
+	<footer id="contact">
+		<h2>Healing<br>
+			Starts From Within<br><a href="mailto:Annyeong@Rifa Mawaddah">Annyeong@Rifa Mawaddah</a></h2>
+			<p>Healing Moments by Rifa mawaddah Alamsyah</p>
+		</footer>
+</body>
+</html>

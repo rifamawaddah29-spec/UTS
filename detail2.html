@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User Experience Design for Dashboard App</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/rifamawaddah_02?igsh=dXJ0azB2Z29yazBv" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/Journaling.jpeg" class="full-width-image" alt="Journaling">
+			<h1 class="project-title">Journaling</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Journaling
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Journaling Menulis untuk Memahami Diri</h2>
+						<p>Journaling bukan tentang tulisan yang indah atau kata-kata yang sempurna. Journaling adalah tentang kejujuran terhadap diri sendiri. Saat seseorang menulis, ia sebenarnya sedang berbicara dengan hatinya sendiri tanpa takut dihakimi siapa pun. Ada hari di mana seseorang terlihat baik-baik saja, tetapi sebenarnya sedang lelah menghadapi banyak hal. Di saat seperti itu, journaling bisa menjadi tempat paling aman untuk menuangkan semua rasa yang dipendam. Lewat tulisan kecil tentang hari yang berat, rasa kecewa, harapan, atau bahkan hal sederhana yang membuat bahagia, seseorang bisa lebih memahami dirinya sendiri. Karena terkadang, kita tidak membutuhkan jawaban dari orang lain, kita hanya perlu didengar oleh diri sendiri. Journaling juga membantu kita melihat bahwa hidup terus berjalan. Saat membaca tulisan lama, kita sering sadar bahwa ternyata kita sudah berhasil melewati banyak hal yang dulu terasa sangat berat.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project black">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Jenis-Jenis Journaling</h2>
+						<ul>
+							<li>Daily Journal : Menulis cerita atau pengalaman sehari-hari agar momen hidup bisa dikenang.</li>
+							<li>Gratitude Journal : Mencatat hal-hal kecil yang membuat hati bersyukur setiap hari.</li>
+							<li>Mood Journal : Menulis tentang emosi dan suasana hati untuk lebih memahami diri sendiri.</li>
+							<li>Bullet Journal : Jurnal terstruktur yang berisi jadwal, target, dan kebiasaan harian.</li>
+                            <li>Dream Journal : Tempat menulis mimpi saat tidur maupun impian tentang masa depan.</li>
+                            <li>Self-Reflection Journal : Jurnal untuk mengenal diri lebih dalam dan memahami isi hati.</li>
+                            <li>Creative Journal : Jurnal bebas berisi gambar, puisi, quotes, atau coretan kreatif.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Kenapa Journaling Itu Penting?</h2>
+						<p>Journaling membantu kita:</p>
+						<ul>
+							<li>Menenangkan pikiran, Mengurangi stres, Mengenal diri sendiri, Menyimpan kenangan hidup, Melatih rasa syukur, Menjadi lebih jujur terhadap perasaan. Kadang kita terlalu sibuk memahami orang lain sampai lupa mendengarkan diri sendiri. Journaling mengajarkan bahwa perasaan kita juga layak didengar. Dan yang paling penting, journaling tidak membutuhkan tulisan yang sempurna. Tidak harus puitis. Tidak harus rapi. Karena inti journaling bukan tentang bagus atau tidaknya tulisan, tetapi tentang keberanian untuk jujur pada diri sendiri.</li>	
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Gallery</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="./img/journaling2.jpg" alt="Journaling">
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<footer id="contact">
+		<h2>Every<br>
+			Page Holds a Story 🤍<br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="25444b414c444b5f444b5049654248444c490b464a48">rifamawaddah29@gmail.com</a></h2>
+			<p>Journaling by Rifa Mawaddah Alamsyah</p>
+		</footer>
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0979519352d845179b7d0b6ab2feaaab","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Linux Strategy for Cybersecurity</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+ 
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/rifamawaddah_02?igsh=dXJ0azB2Z29yazBv" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+ 
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/drakor.png" class="full-width-image" alt="Drakor">
+			<h1 class="project-title">Drakor</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Drakor
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Drakor Cerita yang Tidak Hanya Ditonton, Tetapi Dirasakan</h2>
+						<p>Banyak orang menyukai drakor karena ceritanya terasa hidup dan emosional. Ada drama yang membuat tertawa karena tingkah lucu karakternya, ada juga yang diam-diam membuat hati tersentuh karena ceritanya terasa mirip dengan kehidupan nyata. Drakor sering menghadirkan cerita sederhana tetapi penuh makna. Tentang seseorang yang berjuang meraih mimpi, belajar menerima kehilangan, atau mencoba bertahan di tengah hidup yang tidak mudah. Kadang satu episode drakor bisa menjadi tempat seseorang beristirahat sejenak dari lelahnya dunia nyata.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+ 
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Jenis-Jenis Drakor</h2>
+						<ul>
+							<li>Romance : Drama tentang kisah cinta yang manis dan emosional.</li>
+							<li>Comedy : Drakor ringan dan lucu yang menghibur penonton.</li>
+							<li>Action : Berisi pertarungan, kriminal, dan aksi menegangkan.</li>
+							<li>Thriller & Mystery : Drama penuh rahasia dan teka-teki.</li>
+                            <li>Slice of Life : Menceritakan kehidupan sehari-hari yang realistis.</li>
+                            <li>Fantasy : Menghadirkan unsur supernatural dan dunia fantasi.</li>
+                            <li>School & Youth : Tentang persahabatan, sekolah, dan masa muda.</li>
+                            <li>Historical : Drama berlatar kerajaan atau sejarah Korea zaman dahulu.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+ 
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Kenapa Banyak Orang Menyukai Drakor?</h2>
+						<ul>
+							<li>Karena drakor sering berhasil menyampaikan perasaan yang kadang sulit dijelaskan dalam kehidupan nyata. Ada rasa hangat, nyaman, dan emosional yang membuat penonton merasa “ditemani”. Bagi sebagian orang, drakor juga menjadi tempat untuk beristirahat sejenak dari lelahnya kehidupan. Menonton satu episode setelah hari yang panjang bisa terasa seperti pelukan kecil untuk hati. Dan mungkin itulah alasan drakor begitu disukai karena di balik ceritanya, selalu ada perasaan yang berhasil menyentuh manusia.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+ 
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Gallery</h2>
+						<div class="project-slider">
+							<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+							
+							<div class="slider-container">
+								<div class="slider-slide">
+									<img src="./img/loves.jpeg" alt="Drakor">
+								</div>
+							</div>
+							
+							<div class="slider-controls">
+								<label for="slide1" class="slider-dot"></label>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+ 
+	<footer id="contact">
+		<h2>More Than<br>
+			Just a Drama<br><a href="mailto:Annyeong@Rifa Mawaddah">Annyeong@Rifa Mawaddah</a></h2>
+			<p>Drakor by Rifa Mawaddah Alamsyah</p>
+		</footer>
+</body>
+</html>
